@@ -1,0 +1,61 @@
+body {
+    background-color: #4f4a4a7c;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    tex
+}
+
+div {
+    background-color: #b9858517;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333333;
+    color: #ffffff64;
+    padding: 20px;
+}
+
+nav h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 20px;
+}
+
+head {
+    background-color: rgb(61, 134, 61);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+img { display: block; margin: 0 auto; }
+#profile-picture {
+    border-radius: 50%;
+    position: center;
+}
+#about-me {
+    text-align: center;
+}
+#name-header {
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: rgb(61, 134, 61);
+    text-decoration-thickness: 5px;
+    text-color: rgb(61, 134, 61);
+}
